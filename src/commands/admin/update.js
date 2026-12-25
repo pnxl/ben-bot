@@ -26,6 +26,7 @@ module.exports = {
   alias: ["pull"],
   description: "Pulls the latest commit from git.",
   usage: "{cmdName}",
+  hidden: true,
   cooldown: 0,
 
   // Execute the command asynchronously

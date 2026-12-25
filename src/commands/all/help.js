@@ -15,13 +15,13 @@ module.exports = {
   name: "help",
   alias: [],
   description: "shows all commands or info about a specific command",
-  usage: "{cmdName} (command)",
+  usage: "{cmdName} [command]",
   cooldown: 0,
 
   // Execute the command asynchronously
   async execute(client, message, args) {
     if (args.length > 1) {
-      const embed = new EmbedBuilder().setColor(0xb880fc);
+      const embed = new EmbedBuilder().setColor(0xb0fc80);
 
       const cmdName = args[1].toLowerCase();
       const cmd =
@@ -60,14 +60,14 @@ module.exports = {
       });
     } else {
       const embed = new EmbedBuilder()
-        .setColor(0xb880fc)
+        .setColor(0xb0fc80)
         .setTitle("all commands");
 
       // Get commands from collection
       for (const key of message.client.cmds) {
         const cmd = key[1];
 
-        if (cmd.folder === "admin") {
+        if (cmd.hidden === true) {
           continue;
         } else {
           embed.addFields({
