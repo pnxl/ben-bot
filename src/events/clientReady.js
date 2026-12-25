@@ -1,6 +1,7 @@
 const { Events } = require("discord.js");
 const gradient = require("gradient-string");
 const chalk = require("chalk");
+const config = require('../../config.json')
 
 module.exports = {
   name: Events.ClientReady,
