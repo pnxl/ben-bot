@@ -26,6 +26,7 @@ const client = new Client({
     GatewayIntentBits.GuildMembers,
   ],
 });
+require("./helpers/print").setClient(client);
 client.cmds = new Collection();
 
 // Attach the persistence instance to the client for global access
