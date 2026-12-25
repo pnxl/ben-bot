@@ -1,7 +1,9 @@
 {
-  "name": "",
+  "name": "ben",
   "verbose": true,
-  "prefix": "",
+  "prefix": ".",
   "ownerId": "",
-  "repository": ""
+  "logChannelId": "",
+  "repository": "https://github.com/pnxl/ben-bot",
+  "activity": "waiting for a call | .help"
 }
