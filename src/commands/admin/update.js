@@ -1,35 +1,15 @@
-/*
- * Pulls the latest commit from git.
- *
- * Copyright (c) Jason Fang 2025
- * Code is licensed under MIT
- */
-
-// Import the required modules
-const si = require("systeminformation");
 const { execSync } = require("child_process");
 const { ActionRowBuilder, ButtonStyle, ButtonBuilder } = require("discord.js");
 const print = require("../../helpers/print");
 const config = require("../../../config.json");
 
-// Export the command data for loader
 module.exports = {
-  /*
-   * Command      : update
-   * Aliases      : pull
-   * Usage        : update
-   * Cooldown     : 0
-   */
-
-  // Define data for loader
   name: "update",
   alias: ["pull"],
   description: "Pulls the latest commit from git.",
   usage: "{cmdName}",
   hidden: true,
   cooldown: 0,
-
-  // Execute the command asynchronously
   async execute(client, message, args) {
     if (message.author.id !== config.ownerId)
       return print.info(

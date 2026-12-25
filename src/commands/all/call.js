@@ -1,28 +1,10 @@
-/*
- * A basic test command, it only responds with "Pong!" when it is executed.
- *
- * Copyright (c) Jason Fang 2025
- * Code is licensed under MIT
- */
-
 const { AttachmentBuilder } = require("discord.js");
 
-// Export the command data for loader
 module.exports = {
-  /*
-   * Command      : call
-   * Aliases      : ring
-   * Usage        : call
-   * Cooldown     : 0
-   */
-
-  // Define data for loader
   name: "call",
   alias: ["ring"],
   description: "Call Ben",
   usage: "{cmdName}",
-
-  // Execute the command asynchronously
   async execute(client, message, args) {
     const guildData = await message.client.persistence.get(
       String(message.guild.id),
