@@ -7,6 +7,13 @@ module.exports = {
   once: true,
 
   execute(client) {
+    client.user.setPresence({
+      activities: [{ name: config.activity, type: ActivityType.Watching }],
+      status: PresenceUpdateStatus.Online,
+    });
+    print.debug(
+      `Set bot presence to online and activity to watching '${config.activity}'.`,
+    );
     console.log(
       chalk.bold(
         gradient.pastel(
